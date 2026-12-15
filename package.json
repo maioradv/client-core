@@ -1,6 +1,6 @@
 {
   "name": "@maioradv/client-core",
-  "version": "0.0.9",
+  "version": "0.1.0",
   "description": "Client Core for Maior JS/TS libraries",
   "repository": "https://github.com/maioradv/client-core.git",
   "author": "Maior ADV Srl",
@@ -16,7 +16,7 @@
   },
   "dependencies": {
     "@maioradv/types": "^0.0.8",
-    "axios": "^1.18"
+    "axios": "^1.22"
   },
   "devDependencies": {
     "@types/node": "^24.6.1",

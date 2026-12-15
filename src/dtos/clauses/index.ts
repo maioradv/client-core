@@ -5,6 +5,7 @@ export type StringClause = string | undefined
 export type DateClause = string | Date | undefined
 export type BooleanClause = boolean | undefined
 export type EnumClause<T> = T | T[] | undefined
+export type OneEnumClause<T> = T | undefined
 export type ObjectClause<T> = T | T[] | undefined
 export type MetafieldClause = Partial<Metafield>
 export type TranslationClause = Partial<Translation>
@@ -14,7 +15,7 @@ export type MetadataClause = {
   value:MetadataFilter['value']
 }
 
-export type ClausesDto = Record<string,NumberClause|StringClause|DateClause|BooleanClause|EnumClause<unknown>|ObjectClause<unknown>>
+export type ClausesDto = Record<string,NumberClause|StringClause|DateClause|BooleanClause|EnumClause<unknown>|OneEnumClause<unknown>|ObjectClause<unknown>>
 
 export type DefaultClausesDto = {
   id?:NumberClause,
